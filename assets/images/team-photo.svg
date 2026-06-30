@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="ShopEase team illustration">
+  <rect width="1200" height="800" fill="#f6efe8"/>
+  <rect y="560" width="1200" height="240" fill="#d9c29a"/>
+  <rect x="100" y="180" width="1000" height="430" rx="42" fill="#fcf8f2"/>
+  <rect x="220" y="240" width="760" height="220" rx="28" fill="#ffffff" stroke="#e5d8ca" stroke-width="6"/>
+  <rect x="260" y="270" width="150" height="110" rx="18" fill="#f7c794"/>
+  <rect x="440" y="270" width="150" height="110" rx="18" fill="#7d5b4f"/>
+  <rect x="620" y="270" width="150" height="110" rx="18" fill="#f7c794"/>
+  <rect x="800" y="270" width="120" height="110" rx="18" fill="#d8c09a"/>
+  <circle cx="280" cy="380" r="55" fill="#2f241d"/>
+  <circle cx="520" cy="380" r="55" fill="#2f241d"/>
+  <circle cx="700" cy="380" r="55" fill="#2f241d"/>
+  <path d="M235 432c18-56 65-86 95-86 36 0 80 30 95 86" fill="#2f241d"/>
+  <path d="M475 432c18-56 65-86 95-86 36 0 80 30 95 86" fill="#2f241d"/>
+  <path d="M655 432c18-56 65-86 95-86 36 0 80 30 95 86" fill="#2f241d"/>
+  <circle cx="262" cy="370" r="6" fill="#fff"/>
+  <circle cx="508" cy="370" r="6" fill="#fff"/>
+  <circle cx="688" cy="370" r="6" fill="#fff"/>
+  <path d="M260 395c18 18 42 18 60 0" stroke="#8a4c2b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M500 395c18 18 42 18 60 0" stroke="#8a4c2b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M680 395c18 18 42 18 60 0" stroke="#8a4c2b" stroke-width="6" stroke-linecap="round"/>
+  <rect x="250" y="500" width="220" height="90" rx="20" fill="#fef6ec"/>
+  <rect x="530" y="500" width="220" height="90" rx="20" fill="#fef6ec"/>
+  <text x="600" y="705" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#4f3b2d">A warm team behind every order</text>
+</svg>

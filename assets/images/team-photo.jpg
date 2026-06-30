@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f4efe8"/>
+  <rect y="560" width="1200" height="240" fill="#d9c5a7"/>
+  <rect x="120" y="180" width="960" height="420" rx="36" fill="#f8f3eb"/>
+  <ellipse cx="600" cy="380" rx="220" ry="250" fill="#f1c9a6"/>
+  <circle cx="600" cy="320" r="120" fill="#2f241d"/>
+  <path d="M480 350c15-92 90-140 120-140 72 0 120 60 120 140" fill="#2f241d"/>
+  <path d="M450 300c0-95 70-160 150-160 95 0 155 70 155 160" fill="#3b2b24"/>
+  <path d="M470 250c35-95 110-140 180-140 70 0 125 35 155 95" fill="#f3caa0"/>
+  <circle cx="530" cy="320" r="8" fill="#fff"/>
+  <circle cx="670" cy="320" r="8" fill="#fff"/>
+  <path d="M560 390c24 26 56 26 80 0" stroke="#8d4a2a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 470c50 58 116 90 150 90 42 0 110-28 150-90" fill="#8f5e43"/>
+  <path d="M370 520c50-40 120-60 230-60 110 0 185 20 235 60" fill="#6f4a3d"/>
+  <circle cx="370" cy="280" r="54" fill="#f0c095"/>
+  <path d="M330 240c20-70 62-100 110-100 20 0 40 8 55 22" stroke="#f0c095" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="830" cy="280" r="54" fill="#f0c095"/>
+  <path d="M875 240c-20-70-62-100-110-100-20 0-40 8-55 22" stroke="#f0c095" stroke-width="18" stroke-linecap="round"/>
+  <rect x="180" y="610" width="240" height="110" rx="18" fill="#fff" fill-opacity="0.5"/>
+  <rect x="780" y="610" width="220" height="110" rx="18" fill="#fff" fill-opacity="0.5"/>
+  <text x="600" y="720" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#4b3a2e">A friendly team that cares</text>
+</svg>
